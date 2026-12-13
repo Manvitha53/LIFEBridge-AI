@@ -1,0 +1,68 @@
+
+.map-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.location-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+  color: #047857;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.location-success-icon {
+  color: #059669;
+  font-size: 13px;
+}
+
+.map-error {
+  color: #b91c1c;
+  background: #fef2f2;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.map-loading {
+  color: #475569;
+}
+
+.emergency-map-container {
+  height: 450px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.resource-filter {
+  display: block;
+  padding: 10px;
+  margin: 10px 0 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.resource-card {
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  color: #1e293b;
+}
+
+.map-disclaimer {
+  display: block;
+  margin-top: 15px;
+}
