@@ -5,9 +5,7 @@ import Dashboard from './Dashboard'
 import Analytics from './Analytics'
 import AlertSystem from './AlertSystem'
 import './App.css'
-
-const API_URL = 'http://127.0.0.1:8000'
-
+const API_URL = 'https://lifebridge-ai-0nhe.onrender.com'
 function App() {
   const [language, setLanguage] = useState('English')
   const [description, setDescription] = useState('')
